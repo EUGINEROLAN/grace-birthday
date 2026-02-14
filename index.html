@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Grace 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 40px 30px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 25px 0 15px;
+}
+
+.image-container {
+    margin: 20px 0;
+}
+
+.image-container img {
+    width: 100%;
+    max-height: 500px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.message {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.love {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 25px;
+    color: #ffd6f6;
+    text-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+.note {
+    font-size: 14px;
+    margin-top: 20px;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body onclick="playMusic()">
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="audio/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <h1>Happy Birthday, Grace 🎂</h1>
+
+    <div class="image-container">
+        <img src="image/grace.jpeg" alt="Grace">
+    </div>
+
+    <h2>My Dear Grace 💕</h2>
+
+    <div class="message">
+        Today we celebrate a truly special person — you.<br><br>
+
+        Grace, you are kind, thoughtful, and incredibly inspiring.  
+        Your presence brings warmth and joy to everyone around you.<br><br>
+
+        On your birthday, I pray that God blesses you abundantly,  
+        guides your steps, protects your heart,  
+        and fills your life with happiness, success, and endless love.<br><br>
+
+        May this new year of your life be brighter, greater,  
+        and more beautiful than ever before.
+    </div>
+
+    <div class="love">
+        I love you so much 💖
+    </div>
+
+    <div class="note">
+        (Click anywhere to play music 🎵)
+    </div>
+
+</div>
+
+<script>
+function playMusic() {
+    const music = document.getElementById("bgMusic");
+    music.play();
+}
+</script>
+
+</body>
+</html>
